@@ -1,26 +1,25 @@
-#Questions
-##Meant for thinking; No solutions here.
+# Questions - Meant for thinking; No solutions here.
 
-Vector Spaces <br>
-Why must scalar multiplication come from a field? <br>
-What breaks if additive inverses do not exist? <br>
-What breaks if addition is not commutative? <br>
-Why is the additive identity unique? <br>
+## Vector Spaces   
+Why must scalar multiplication come from a field?    
+What breaks if additive inverses do not exist?   
+What breaks if addition is not commutative?   
+Why is the additive identity unique?    
 
-Fields <br>
-Why isn't Z a field? <br>
-Why does every field contain 0 and 1? <br>
-Can a finite field exist? <br>
+## Fields    
+Why isn't Z a field?    
+Why does every field contain 0 and 1?    
+Can a finite field exist?    
 
-F^S 
-Why does pointwise addition satisfy the vector space axioms? <br>
-Why is F^n a special case of F^S? <br>
-What advantages does the function viewpoint provide? <br>
-Why does pointwise addition satisfy the vector space axioms? <br>
+## F^S 
+Why does pointwise addition satisfy the vector space axioms?    
+Why is F^n a special case of F^S?    
+What advantages does the function viewpoint provide?   
+Why does pointwise addition satisfy the vector space axioms?    
 
-Subspaces <br>
+## Subspaces    
 Is R^R R-dimensional? just like how R^2 is 2-dimensional? If not, why? 
 
 
-Random/advanced <br>
-Why are isomorphisms important? <br>
+## Random/advanced    
+Why are isomorphisms important?     
